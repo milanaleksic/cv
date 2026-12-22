@@ -30,7 +30,7 @@ Java, Spring Boot, Go, Python, AWS, Kubernetes, PostgreSQL, MySQL, ClickHouse, O
 Member of the platform team, where I lead architectural changes and AI adoption across Product & Engineering to support rapid ARR growth, while staying hands-on. Highlights:
 
 * **Platform core**: migrated the backend from our in-house DI framework to Spring Boot 4, with team-wide conventions enforced by ArchUnit
-* **Event Bridge**: novel pubsub system for real time data access via encrypted tunnel between Frontend and k8s runner on customer premises
+* **SecureView**: novel pubsub system for real time data access via encrypted tunnel between Frontend and k8s runner on customer premises
 * **Usage-based licensing**: built the SPU consumption pipeline end to end (ingest, reconciliation, usage ledger, public API, MCP for business ops) and co-built the internal consumption dashboard
 * **Enterprise identity**: SCIM 2.0 provisioning, SAML improvements and service account roles
 * **AI & MCP**: end-to-end OAuth solution with dynamic client registration (DCR) for the remote MCP server on our platform
