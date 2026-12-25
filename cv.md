@@ -36,7 +36,7 @@ Member of the platform team, where I lead architectural changes and AI adoption 
 * **AI & MCP**: end-to-end OAuth solution with dynamic client registration (DCR) for the remote MCP server on our platform
 * **Performance & CI/CD**: ClickHouse read paths, MySQL tuning, standardized feature flags, and a faster, sharded backend test pipeline
 
-Increased developer velocity by creating `spritz` (a local E2E development platform) and `chain` (an agentic development system with autonomous PR/CI/CD management and background ticket/review control planes, basically a “factory with the lights on”).
+Increased developer velocity by creating `spritz` (a local E2E development platform), `prosecco` (a desktop client for Soda’s admin APIs) and `chain` (an agentic development system with autonomous PR/CI/CD management and background ticket/review control planes, basically a “factory with the lights on”).
 </details>
 
 <details><summary><h3>[2020-2026] Senior Software Engineer @ Soda (remote; HQ in Brussels, Belgium)</h3></summary>
